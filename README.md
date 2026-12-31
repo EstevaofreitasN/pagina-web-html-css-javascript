@@ -1,21 +1,23 @@
 # Página Web — HTML, CSS e JavaScript
 
-Projeto feito na ETEC por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet (Praia Grande, SP).
+Página web desenvolvida por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet.
 
-## O que tem aqui
+## Tecnologias
 
-- `index.html` — estrutura da página (título, texto e botão)
-- `style.css` — aparência (cores, espaçamento e botão)
-- `script.js` — interação (mensagem ao clicar no botão)
+HTML, CSS e JavaScript.
 
-## Como recriar aprendendo
+## Estrutura
 
-1. Crie uma pasta vazia no computador.
-2. Crie `index.html` e digite a estrutura. Abra no navegador e confira.
-3. Crie `style.css`, ligue no HTML com `<link>` e mude uma cor para testar.
-4. Crie `script.js`, ligue com `<script>` e clique no botão.
-5. Troque o texto da mensagem e teste de novo.
+- `index.html` — estrutura e conteúdo da página
+- `style.css` — apresentação visual
+- `script.js` — comportamento e interação
 
-## Como abrir
+## Execução
 
-Dê dois cliques em `index.html`. Não precisa instalar nada.
+Abrir `index.html` no navegador, sem servidor ou dependências.
+
+## Funcionamento
+
+1. O HTML define título, textos e botão de ação.
+2. O CSS centraliza o conteúdo em cartão e aplica cores e espaçamentos.
+3. O JavaScript registra o evento de clique e atualiza a mensagem exibida na página.
