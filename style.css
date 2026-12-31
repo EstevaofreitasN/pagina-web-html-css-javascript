@@ -1,0 +1,22 @@
+/* CSS: cuida da aparência da página */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+}
+main {
+  max-width: 640px;
+  margin: 48px auto;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  text-align: center;
+}
+button {
+  background: #0969da;
+  color: #ffffff;
+  border: 0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
